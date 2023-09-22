@@ -28,5 +28,5 @@ div align=<"left">
 	</a> 
 </div>
 
-[visakadi] (mailto: vijitha_v1@yahoo.com)
+[visa] (mailto: vijitha_v1@yahoo.com)
 Welcome to the Visa wiki!
