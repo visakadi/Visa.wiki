@@ -1,18 +1,10 @@
 #  **How To Use Calculator App in iPhone**
 
-***
-
 
  ## Summary
 
-In this section you will find instructions on how to:
+In  the calculator app the user will be able to add/subtract numbers.
 
-* add
-* subtract 
-
- numbers in the calculator app in the iPhone.
-
-***
 
 
 ## Prerequisites
